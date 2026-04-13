@@ -1,0 +1,28 @@
+[package]
+name    = "auth"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+jsonwebtoken.workspace = true
+mongodb.workspace = true
+bson = { workspace = true, features = ["chrono-0_4"] }
+tokio.workspace = true
+actix-web.workspace = true 
+actix-http.workspace = true
+actix-rt.workspace = true
+reqwest.workspace = true
+urlencoding.workspace =  true
+tracing-appender.workspace = true
+uuid = { version = "1.6", features = ["v4", "serde"] }
+rand = "0.8"
+
+utils = { path = "../utils" }
+database = { path = "../database" }
+middleware = { path = "../middleware" }
+
+[dev-dependencies]
+actix-rt = "2.2"

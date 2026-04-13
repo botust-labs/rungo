@@ -1,0 +1,17 @@
+[package]
+name = "messaging"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+mongodb.workspace = true
+database = { path = "../database" }
+utils    = { path = "../utils" }
+thiserror.workspace = true
+uuid.workspace = true
+actix-web.workspace = true
+middleware = { path = "../middleware" }

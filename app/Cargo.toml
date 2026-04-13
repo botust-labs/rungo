@@ -1,0 +1,30 @@
+[package]
+name    = "app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+dotenvy.workspace    = true
+actix-web.workspace  = true
+serde.workspace      = true
+serde_json.workspace = true
+mongodb.workspace    = true
+tokio.workspace      = true
+uuid.workspace       = true
+jsonwebtoken.workspace = true
+actix-rt.workspace   = true
+
+auth       = { path = "../auth" }
+agencies   = { path = "../agencies" }
+payments   = { path = "../payments" }
+database   = { path = "../database" }
+utils      = { path = "../utils" }
+middleware = { path = "../middleware" }
+listings   = { path = "../listings" }
+videos     = { path = "../videos" }
+contact-us = { path = "../contact-us" }
+profile    = { path = "../profile" }
+actix-cors = "0.7"
+actix-ws.workspace = true
+messaging = { path = "../messaging" }
+futures-util.workspace = true

@@ -1,0 +1,18 @@
+[package]
+name              = "contact-us"
+version           = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde      = { workspace = true }
+serde_json = { workspace = true }
+actix-web  = { workspace = true }
+chrono     = { workspace = true }
+mongodb    = { workspace = true }
+uuid       = { version = "1.0", features = ["v4", "serde"] }
+
+database   = { path = "../database" }
+utils      = { path = "../utils" }
+middleware = { path = "../middleware" }
+
